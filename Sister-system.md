@@ -1,0 +1,1 @@
+[Svof](https://github.com/svof/svof) is a sister system to m&mf. Originally derived from the m&m engine, it is mostly the same but with accommodations for Achaea. Some Svof features are absent though, such as serverside curing, so have a look at the other Achaean system if you're creating a new system to deal with something new in m&mf.
