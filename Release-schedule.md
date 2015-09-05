@@ -1,0 +1,1 @@
+m&mf is released on every 1st and 15th of the month, barring urgent updates (such as a game-breaking change or a major issue discovered and fixed in the system).
